@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+tests/capturas/
+# Las fotos originales (con su ubicación GPS) nunca se suben: solo las versiones limpias
+originales-fotos/
+.claude/
