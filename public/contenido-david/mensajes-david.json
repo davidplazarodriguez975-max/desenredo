@@ -1,5 +1,29 @@
 {
-  "bienvenida": "Irene: esto lo he hecho para ti. Para esos momentos en los que tienes mil cosas en la cabeza y no sabes por cuál empezar. Cuando estoy, me las cuentas y las ordenamos. Cuando no estoy, aquí tienes un poquito de eso. Sin prisas y sin culpas. — David",
+  "bienvenida": "Irene: esto lo he hecho para ti, sin prisas y sin culpas. Simplemente esto es para esos momentos en los que tienes mil cosas en la cabeza y no sabes por cuál empezar. Cuando estoy, me las cuentas y las ordenamos juntos y te apoyo en todo lo que yo pueda, pero cuando yo no estoy, aquí tienes un poquito de mi ayuda. Espero que te guste — David",
   "titulos": {},
-  "mensajes": []
+  "mensajes": [{ "texto": "Yo siempre voy a estar orgulloso de ti gorda. Siempre. No lo dudes", "estados": ["de_bajon", "cansada"], "momento": "completar" },
+    { "texto": "Quiero que respires, estoy ahí contigo, vamos a relajarnos juntitos mi vida.", "estados": ["agobiada"], "momento": "bloqueo" },
+    { "texto": "Hoy te has ganado que te invite a un par de achuchones y a una buena cena para el día que me digas :).", "estados": [], "momento": "sorpresa" },
+    { "texto": "Tú puedes con todo mi vida, y yo confío en tí, siempre me vas a tener a tu lado.", "estados": ["de_bajon", "cansada"], "momento": "completar" },
+    { "texto": "Nada más importa ahora que tú misma, tranquilízate, esfuérzate en calmarte y dibuja una sonrisa en la cara mi chica.", "estados": ["agobiada"], "momento": "bloqueo" },
+    { "texto": "Te has ganado un pedazo de masaje con puspis.", "estados": [], "momento": "sorpresa" },
+    { "texto": "Vamos mi vida, esté haciendo lo que esté haciendo, tú sabes que yo estoy contigo, eso nunca lo dudes.", "estados": ["de_bajon", "cansada"], "momento": "completar" },
+    { "texto": "Mi vida desahógate todo lo que necesites, te apachucharé lo más fuerte posible cuando te vea.", "estados": ["agobiada"], "momento": "bloqueo" },
+    { "texto": "Te has ganado un millón de besos y de mimitos para cuando la princesa desee.", "estados": [], "momento": "sorpresa" },
+    { "texto": "Eres la mejor Irene, confía en ti, eres más fuerte de lo que piensas, todos sabemos que tú puedes.", "estados": ["de_bajon", "cansada"], "momento": "completar" },
+    { "texto": "Todo pasará amorcito, yo sé que tu puedes con lo que te propongas, ¡¡¡demuéstratelo!!!", "estados": ["agobiada"], "momento": "bloqueo" },
+    { "texto": "Yo siempre he confiado en ti mi gorda :). Estoy muy orgulloso de ti.", "estados": [], "momento": "sorpresa" },
+    { "texto": "Mira por donde, una menos. Estoy muy orgulloso de ti. ", "estados": ["de_bajon", "cansada"], "momento": "completar" },
+    { "texto": "No tienes porque hacerlo todo mi vida, solo lo siguiente, y muy chiquitito, después hay paz.", "estados": ["agobiada"], "momento": "bloqueo" },
+    { "texto": "Vale por un día en el que no me pedorreo (o lo intento)", "estados": [], "momento": "sorpresa" },
+    { "texto": "Hecho, y sin tener que darte yo la lata jejeje.", "estados": ["de_bajon", "cansada"], "momento": "completar" },
+    { "texto": "Bloquearse no cuenta como fallar. Respira, que yo te espero una eternidad si hace falta.", "estados": ["agobiada"], "momento": "bloqueo" },
+    { "texto": "Sabes qué recuerdo mucho? Aquel primer beso que nos dimos el 14 de julio. Ese día gané yo más que España entera.", "estados": [], "momento": "sorpresa" },
+    { "texto": "Esto se merece un abrazo de los largos. Te lo guardo para luego.", "estados": ["de_bajon", "cansada"], "momento": "completar" },
+    { "texto": "Hoy no hace falta hacerlo bien. Vale con hacerlo un poquito.", "estados": ["agobiada"], "momento": "bloqueo" },
+    { "texto": "Que sepas que te has ganado una lluvia de abrazos infinita.", "estados": [], "momento": "sorpresa" },
+    { "texto": "Hoy no te pido nada, solo que te trates bonito, como te trataría yo.", "estados": ["de_bajon", "cansada"], "momento": "completar" },
+    { "texto": "Si estuviera contigo te diría: vamos, podemos juntos los primeros dos minutos. Haz como que estoy.", "estados": ["agobiada"], "momento": "bloqueo" },
+    { "texto": "¡Hoy estás imparable! A por la más gorda, que puedes.", "estados": [], "momento": "sorpresa" }
+]
 }
